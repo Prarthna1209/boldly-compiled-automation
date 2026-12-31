@@ -1,0 +1,64 @@
+{
+  "youtube": [
+    {
+      "id": "pjKdIJ1JUWc",
+      "title": "Python or C#? The Ultimate Programming Showdown \ud83d\ude80",
+      "published_at": "2026-05-17T14:22:07Z",
+      "duration_sec": 39,
+      "is_short": true,
+      "privacy_status": "public"
+    },
+    {
+      "id": "U2kliDIjWcY",
+      "title": "STOP Writing Messy Python Code (5 Easy Tips) \ud83d\ude80",
+      "published_at": "2026-05-14T07:21:35Z",
+      "duration_sec": 25,
+      "is_short": true,
+      "privacy_status": "public"
+    },
+    {
+      "id": "Mh_JL44miZA",
+      "title": "Stop the $1 Billion Mistake! \ud83d\uded1 Null Checks Explained #Shorts #dotnet #csharp #netcode",
+      "published_at": "2026-05-07T07:25:01Z",
+      "duration_sec": 87,
+      "is_short": true,
+      "privacy_status": "public"
+    },
+    {
+      "id": "_abr9iFmHFw",
+      "title": "C# Performance Hack: Generics",
+      "published_at": "2026-04-11T08:39:19Z",
+      "duration_sec": 38,
+      "is_short": true,
+      "privacy_status": "public"
+    },
+    {
+      "id": "qq10RQQlN4E",
+      "title": "Stop Using == for Strings in LINQ! \ud83d\ude80 (.NET Performance Tip)  #codingtips #dotnet #developer #linq",
+      "published_at": "2026-03-26T07:00:45Z",
+      "duration_sec": 77,
+      "is_short": false,
+      "privacy_status": "public"
+    },
+    {
+      "id": "gf0j65ddcgY",
+      "title": "STOP Using .Count() in LINQ! \ud83d\uded1 (Use This Instead)",
+      "published_at": "2026-03-21T07:08:28Z",
+      "duration_sec": 59,
+      "is_short": true,
+      "privacy_status": "public"
+    },
+    {
+      "id": "aA5bwKTsHTc",
+      "title": "Stop doing THIS in .NET loops! \ud83d\uded1#dotnet #csharp #womenintech #quicktips #coding #codingtips #shorts",
+      "published_at": "2026-03-19T07:03:57Z",
+      "duration_sec": 48,
+      "is_short": true,
+      "privacy_status": "public"
+    }
+  ],
+  "instagram": [],
+  "uploaded_local_files": [],
+  "last_youtube_sync": "2026-12-31T07:28:47.330058+00:00",
+  "last_instagram_sync": null
+}

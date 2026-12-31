@@ -6,8 +6,10 @@
     "series": ".NET Performance",
     "level": "Intermediate",
     "angle": "Compare common LINQ mistakes (multiple enumeration, ToList too early, Count() > 0 vs Any(), closures, EF Core client evaluation) with clean, fast fixes.",
+    "related_long_id": null,
     "status": "queued",
     "youtube_id": null,
+    "instagram_id": null,
     "scheduled_at": null,
     "created_at": null
   },
@@ -18,8 +20,10 @@
     "series": "ASP.NET Core Deep Dive",
     "level": "Beginner to Intermediate",
     "angle": "Visualize how HTTP requests flow through Use, Run, Map, custom middleware classes, and short-circuiting with real runnable examples.",
+    "related_long_id": null,
     "status": "queued",
     "youtube_id": null,
+    "instagram_id": null,
     "scheduled_at": null,
     "created_at": null
   },
@@ -30,8 +34,10 @@
     "series": "C# Concurrency",
     "level": "Intermediate",
     "angle": "Cover async void, .Result deadlocks, missing CancellationToken, overusing Task.Run, Task.WhenAll vs sequential awaits, and ValueTask.",
+    "related_long_id": null,
     "status": "queued",
     "youtube_id": null,
+    "instagram_id": null,
     "scheduled_at": null,
     "created_at": null
   },
@@ -42,8 +48,10 @@
     "series": "ASP.NET Core Deep Dive",
     "level": "Beginner to Intermediate",
     "angle": "Explain DI lifetimes visually, demonstrate the captive dependency bug, and show how to resolve scoped services inside a Singleton using IServiceScopeFactory.",
+    "related_long_id": null,
     "status": "queued",
     "youtube_id": null,
+    "instagram_id": null,
     "scheduled_at": null,
     "created_at": null
   },
@@ -54,8 +62,10 @@
     "series": ".NET Performance",
     "level": "Intermediate to Advanced",
     "angle": "Build a producer-consumer queue using Channel<T>, BackgroundService, bounded capacity backpressure, and graceful shutdown.",
+    "related_long_id": null,
     "status": "queued",
     "youtube_id": null,
+    "instagram_id": null,
     "scheduled_at": null,
     "created_at": null
   },
@@ -66,8 +76,10 @@
     "series": "EF Core Mastery",
     "level": "Intermediate",
     "angle": "Show before/after SQL and C# code for N+1 queries, projection with Select, AsNoTracking, AsSplitQuery, and ExecuteUpdate/ExecuteDelete.",
+    "related_long_id": null,
     "status": "queued",
     "youtube_id": null,
+    "instagram_id": null,
     "scheduled_at": null,
     "created_at": null
   },
@@ -78,8 +90,10 @@
     "series": "Clean Architecture in .NET",
     "level": "Intermediate",
     "angle": "Build a lightweight generic Result<T> type, compare exception overhead vs explicit error returns, and map results cleanly to ASP.NET Core ProblemDetails.",
+    "related_long_id": null,
     "status": "queued",
     "youtube_id": null,
+    "instagram_id": null,
     "scheduled_at": null,
     "created_at": null
   },
@@ -90,8 +104,10 @@
     "series": ".NET Performance",
     "level": "Intermediate to Advanced",
     "angle": "Show how string.Substring allocates heap memory vs ReadOnlySpan<char>.Slice on the stack, with real string parsing examples.",
+    "related_long_id": null,
     "status": "queued",
     "youtube_id": null,
+    "instagram_id": null,
     "scheduled_at": null,
     "created_at": null
   },
@@ -102,8 +118,10 @@
     "series": "ASP.NET Core Deep Dive",
     "level": "Intermediate",
     "angle": "Compare all three interfaces, add startup validation with ValidateDataAnnotations and ValidateOnStart, and avoid magic configuration strings.",
+    "related_long_id": null,
     "status": "queued",
     "youtube_id": null,
+    "instagram_id": null,
     "scheduled_at": null,
     "created_at": null
   },
@@ -114,8 +132,10 @@
     "series": "Modern C#",
     "level": "Beginner to Intermediate",
     "angle": "Refactor nested if/else chains into switch expressions, property patterns, relational patterns, and list patterns.",
+    "related_long_id": null,
     "status": "queued",
     "youtube_id": null,
+    "instagram_id": null,
     "scheduled_at": null,
     "created_at": null
   },
@@ -129,6 +149,7 @@
     "related_long_id": "dotnet-001",
     "status": "rendered",
     "youtube_id": null,
+    "instagram_id": null,
     "scheduled_at": "2027-01-01T12:30:00Z",
     "created_at": "2026-12-30T14:29:43.392083+00:00"
   },
@@ -140,10 +161,11 @@
     "level": "Intermediate",
     "angle": "Explain how unhandled exceptions in async void crash the process and why returning Task fixes it.",
     "related_long_id": "dotnet-003",
-    "status": "queued",
-    "youtube_id": null,
-    "scheduled_at": null,
-    "created_at": null
+    "status": "uploaded",
+    "youtube_id": "r_7JLxmEQ6w",
+    "instagram_id": null,
+    "scheduled_at": "2027-01-05T12:30:00Z",
+    "created_at": "2026-12-31T07:30:24.582396+00:00"
   },
   {
     "id": "short-003",
@@ -155,6 +177,7 @@
     "related_long_id": "dotnet-006",
     "status": "queued",
     "youtube_id": null,
+    "instagram_id": null,
     "scheduled_at": null,
     "created_at": null
   },
@@ -168,6 +191,7 @@
     "related_long_id": null,
     "status": "queued",
     "youtube_id": null,
+    "instagram_id": null,
     "scheduled_at": null,
     "created_at": null
   },
@@ -181,6 +205,7 @@
     "related_long_id": "dotnet-010",
     "status": "queued",
     "youtube_id": null,
+    "instagram_id": null,
     "scheduled_at": null,
     "created_at": null
   },
@@ -194,6 +219,7 @@
     "related_long_id": "dotnet-003",
     "status": "queued",
     "youtube_id": null,
+    "instagram_id": null,
     "scheduled_at": null,
     "created_at": null
   },
@@ -207,6 +233,7 @@
     "related_long_id": null,
     "status": "queued",
     "youtube_id": null,
+    "instagram_id": null,
     "scheduled_at": null,
     "created_at": null
   },
@@ -220,6 +247,7 @@
     "related_long_id": "dotnet-003",
     "status": "queued",
     "youtube_id": null,
+    "instagram_id": null,
     "scheduled_at": null,
     "created_at": null
   },
@@ -233,6 +261,7 @@
     "related_long_id": "dotnet-004",
     "status": "queued",
     "youtube_id": null,
+    "instagram_id": null,
     "scheduled_at": null,
     "created_at": null
   },
@@ -246,6 +275,7 @@
     "related_long_id": null,
     "status": "queued",
     "youtube_id": null,
+    "instagram_id": null,
     "scheduled_at": null,
     "created_at": null
   }
