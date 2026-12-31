@@ -1,0 +1,25 @@
+# Python environment & cache
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node / Remotion
+renderer/node_modules/
+renderer/out/
+renderer/public/audio/
+renderer/public/manifest.json
+
+# IDE / Visual Studio
+.vs/
+
+# Secrets & credentials
+.env
+credentials/
+
+# Generated artifacts & models
+output/
+models/
+temp/
+logs/
+uploads/**/*.mp4
